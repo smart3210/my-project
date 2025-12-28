@@ -1,0 +1,64 @@
+body {
+    background: linear-gradient(to right, orange, rgba(0, 0, 0, 0.766)50% );  
+
+}
+.form{
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8)50%, orange);
+    border-radius: 10px;
+    padding: 25px; 
+    display: flex;
+    justify-self:center;
+    flex-direction: column;
+    margin-top: 150px;
+}
+
+.form h2{
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color: orange;
+    font-size: 22px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+
+ .form a{
+    text-decoration: none;
+ }
+.form input{
+    width: 240px;
+    height :35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+    
+}
+
+::placeholder{
+    color: white;
+    font-family: Arial;
+}
+.btnn {
+    
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-weight: bolder;
+    background-color: orange;
+
+}
+.btnn a{
+    text-decoration: none;
+}
